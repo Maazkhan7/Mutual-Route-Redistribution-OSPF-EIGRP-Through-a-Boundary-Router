@@ -26,6 +26,8 @@ Real enterprise networks rarely run a single routing protocol end-to-end — mer
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    L1: 10.1.1.1/32           L1: 20.1.1.1/32           L1: 30.1.1.1/32
 
@@ -177,6 +179,22 @@ D     192.168.3.0/24  [90/28416] via 2.1.1.2, GigabitEthernet0/1
 - Cisco Packet Tracer
 - Cisco IOS (OSPF, EIGRP, Route Redistribution)
 - `show ip route`, `redistribute eigrp`, `redistribute ospf`
+
+---
+
+## 📸 Screenshots
+
+**R1 IP route**
+
+![R1 IP route](images/01-r1-ip-route.png)
+
+**IP route**
+
+![IP route](images/02-ip-route.png)
+
+**IP route**
+
+![IP route](images/03-ip-route.png)
 
 ---
 
